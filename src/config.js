@@ -18,8 +18,8 @@ const Config = {
     botToken: process.env.TELEGRAM_BOT_TOKEN || ''
   },
   translate: {
-    // 默认使用 LibreTranslate 公共端点；建议自建或配置稳定端点
-    url: process.env.LIBRETRANSLATE_URL || 'https://libretranslate.com',
+    // LibreTranslate 服务端点（必须通过 .env 设置）
+    url: (process.env.LIBRETRANSLATE_URL || '').trim(),
     // 若你的服务启用了 API Key，可在此设置
     apiKey: process.env.LIBRETRANSLATE_API_KEY || '',
     // 请求超时（毫秒）
